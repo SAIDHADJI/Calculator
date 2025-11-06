@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Calculator</title>
+</head>
+
+<style>
+    .scrollBar::-webkit-scrollbar {
+        display: none;
+    }
+</style>
+
+<body>
+
+    <div class="relative w-full h-screen flex justify-center items-center p-4">
+        <div class="w-full sm:w-96 border border-gray-200 bg-gray-50 rounded-lg p-2 space-y-2">
+            <div class="flex gap-4">
+                <img src="logo.png" alt="" class="w-6 h-6">
+                <h1 class="">Calculator</h1>
+            </div>
+
+            <div id="display"
+                class="w-full h-20 sm:h-32 flex items-end text-5xl text-gray-800 font-light py-2 overflow-x-scroll whitespace-nowrap break-keep scrollBar">
+            </div>
+
+            <div class="w-full grid grid-cols-4 gap-2">
+                <button data-op="+"
+                    class="text-lg bg-gray-100 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">+</button>
+                <button data-op="-"
+                    class="text-lg bg-gray-100 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">-</button>
+                <button data-op="×"
+                    class="text-lg bg-gray-100 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">×</button>
+                <button data-op="÷"
+                    class="text-lg bg-gray-100 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">÷</button>
+
+                <button data-num="7"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">7</button>
+                <button data-num="8"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">8</button>
+                <button data-num="9"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">9</button>
+                <button data-op="%"
+                    class="text-lg bg-gray-100 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">%</button>
+
+                <button data-num="4"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">4</button>
+                <button data-num="5"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">5</button>
+                <button data-num="6"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">6</button>
+                <button id="clear"
+                    class="text-lg text-white bg-[#555555] flex justify-center items-center border border-gray-200 rounded-md px-2 py-3">C</button>
+
+                <button data-num="1"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">1</button>
+                <button data-num="2"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">2</button>
+                <button data-num="3"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">3</button>
+                <button id="delete"
+                    class="text-lg text-white bg-[#555555] flex justify-center items-center border border-gray-200 rounded-md px-2 py-3"><i
+                        class="fa-solid fa-delete-left"></i></button>
+
+                <button data-num="."
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">.</button>
+                <button data-num="0"
+                    class="text-lg bg-white text-gray-600 flex justify-center border items-center border-gray-200 rounded-md px-2 py-3">0</button>
+                <button id="equals"
+                    class="text-lg text-white bg-[#5fc314] flex justify-center items-center border border-gray-200 rounded-md px-2 py-3 col-span-2"><i
+                        class="fa-solid fa-equals"></i></button>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 w-full p-2 text-center text-sm text-gray-500">©2025 Said Hadji. All rights reserved</div>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
